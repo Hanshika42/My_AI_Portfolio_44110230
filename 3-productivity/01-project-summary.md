@@ -2,12 +2,17 @@
 
 ## Weekly Meal Planner & Grocery List
 
-The Weekly Meal Planner & Grocery List is an AI-assisted application designed to help users organise meals for a week and prepare a corresponding grocery list. Users provide planning preferences, and the application uses a recipe dataset together with an AI-assisted workflow to produce a structured meal plan.
+The Weekly Meal Planner & Grocery List is an AI-assisted application developed to help users plan meals for an entire week and generate a corresponding grocery list.
 
-The project uses Python and Streamlit for the application interface, Pandas for working with recipe data, and a Groq-hosted language model for generating the plan. The recipe information is stored in CSV format. The application also uses structured prompts to guide the model's response.
+Users provide their meal-planning preferences, and the application combines recipe data with an AI-powered workflow to generate a structured weekly meal plan.
 
-The project demonstrates how a small AI-assisted application can combine a fixed dataset, user inputs, prompt instructions and programmatic checks to produce a practical output.
+The application is developed using **Python and Streamlit**, with **Pandas** for recipe data processing and the **Groq API** for AI-based generation. Recipe information is maintained in a CSV dataset, while structured prompts guide the AI response.
 
-## Verification note
+The project demonstrates how user inputs, structured datasets, prompt engineering and programmatic validation can be combined to build a practical AI-assisted application.
 
-Before submitting this summary, compare every technical statement with the current `app.py`, `requirements.txt`, dataset and deployed application. Confirm the live deployment URL and add a screenshot of a successful run if required.
+## Verification
+
+- Confirmed the technologies used against the project files.
+- Reviewed the project workflow and dataset structure.
+- Checked the application output against the intended functionality.
+
