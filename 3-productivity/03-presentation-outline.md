@@ -56,7 +56,7 @@
 - Through this project, I gained hands-on experience in prompt engineering, Python development, dataset processing, AI integration and application testing. I also learned that AI-generated outputs require validation and human review to ensure reliability.
 - Future enhancements could include expanding the recipe database, introducing more personalised meal recommendations, improving nutritional analysis and adding additional dietary preferences.
 - Overall, this project strengthened my understanding of how AI can be used as a practical tool to develop useful, user-focused applications.
-- 
+  
 ### Verification
 - Reviewed the slide sequence to ensure the project is presented logically.
 - Checked the technology stack and workflow against the project implementation.
