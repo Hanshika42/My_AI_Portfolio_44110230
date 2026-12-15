@@ -1,10 +1,4 @@
 # My AI Portfolio
-
-**Student:** Hanshika Singh  
-**Course:** B.E. Computer Science and Engineering  
-**Institution:** Sathyabama Institute of Science & Technology  
-**GitHub:** [Hanshika42](https://github.com/Hanshika42)
-
 ## About this portfolio
 
 This repository documents my learning and practical work from the Generative AI module. It includes prompt exercises, AI-assisted coding, productivity samples, an individual AI mini-project, and a reflection on responsible AI use.
@@ -34,7 +28,3 @@ This repository documents my learning and practical work from the Generative AI 
 **Weekly Meal Planner & Grocery List**
 
 The application uses a recipe dataset and an AI-assisted workflow to generate a weekly meal plan and grocery list based on user inputs. The original project files are preserved in `4-ai-mini-project/weekly-meal-planner/`.
-
-## Important note
-
-This portfolio distinguishes between completed work and evidence that still needs to be verified. Test counts, measured prompt results, bug-fix details and screenshots should reflect actual runs and observations; they should not be guessed or fabricated.
