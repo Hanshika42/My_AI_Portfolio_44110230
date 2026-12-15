@@ -52,11 +52,7 @@
 - Treat calorie and nutrition recommendations as informational, not medical advice.
 
 ### Slide 9 – Conclusion and Future Scope
-
-The Weekly Meal Planner & Grocery List project demonstrates how Generative AI can be integrated with traditional programming and structured data to solve a practical everyday problem.
-
-Through this project, I gained hands-on experience in prompt engineering, Python development, dataset processing, AI integration and application testing. I also learned that AI-generated outputs require validation and human review to ensure reliability.
-
-Future enhancements could include expanding the recipe database, introducing more personalised meal recommendations, improving nutritional analysis and adding additional dietary preferences.
-
-Overall, this project strengthened my understanding of how AI can be used as a practical tool to develop useful, user-focused applications.
+- The Weekly Meal Planner & Grocery List project demonstrates how Generative AI can be integrated with traditional programming and structured data to solve a practical everyday problem.
+- Through this project, I gained hands-on experience in prompt engineering, Python development, dataset processing, AI integration and application testing. I also learned that AI-generated outputs require validation and human review to ensure reliability.
+- Future enhancements could include expanding the recipe database, introducing more personalised meal recommendations, improving nutritional analysis and adding additional dietary preferences.
+- Overall, this project strengthened my understanding of how AI can be used as a practical tool to develop useful, user-focused applications.
