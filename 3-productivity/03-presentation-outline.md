@@ -8,14 +8,14 @@
 - Student name and course
 
 ### Slide 2 – Problem Statement
-- Planning meals for an entire week can take time.
+- Planning meals for an entire week can be time-consuming.
 - Users need to consider meal types, dietary preferences and calorie limits.
-- Preparing a grocery list separately adds effort.
+- Preparing a separate grocery list requires additional effort.
 
 ### Slide 3 – Proposed Solution
-- An interactive Streamlit application.
+- An interactive application developed using Streamlit.
 - Recipe dataset combined with an AI-assisted planning workflow.
-- Weekly meal plan and grocery-list generation.
+- Automated generation of weekly meal plans and grocery lists.
 
 ### Slide 4 – Technology Stack
 - Python
@@ -25,29 +25,38 @@
 - CSV recipe dataset
 
 ### Slide 5 – Working Flow
-- Collect user preferences.
-- Read and filter recipe data.
-- Construct the AI prompt.
-- Generate the proposed weekly plan.
-- Validate and display the result.
+1. Collect user preferences.
+2. Read and filter recipe data.
+3. Construct a structured AI prompt.
+4. Generate the proposed weekly meal plan.
+5. Validate and display the results.
+6. Generate the corresponding grocery list.
 
-### Slide 6 – Demonstration
-- Show actual application inputs.
-- Generate a plan.
-- Show the resulting meals and grocery list.
-- Use screenshots from a successful current run.
+### Slide 6 – Application Demonstration
+- Display the application interface.
+- Enter meal-planning preferences.
+- Generate a weekly meal plan.
+- Demonstrate the resulting meals and grocery list.
+- Include screenshots from a successful application run.
 
 ### Slide 7 – Testing and Improvement
-- Present actual test cases and outcomes.
-- Explain at least one observed failure.
-- Describe one change and its re-test result.
+- Present actual test cases and their outcomes.
+- Explain an observed failure or limitation.
+- Describe the improvement implemented.
+- Show the re-test result.
 
-### Slide 8 – Responsible AI and Conclusion
-- Check generated recommendations against the recipe dataset.
-- Review dietary constraints and allergens.
-- Avoid treating generated nutrition information as medical advice.
-- Summarise learning and future enhancements.
+### Slide 8 – Responsible AI
+- Validate generated recommendations against the recipe dataset.
+- Check dietary preferences and allergen information.
+- Review AI-generated outputs for accuracy.
+- Treat calorie and nutrition recommendations as informational, not medical advice.
 
-## Verification note
+### Slide 9 – Conclusion and Future Scope
 
-This is a proposed slide outline, not evidence that a presentation has been delivered. Verify the workflow against the actual application and insert genuine screenshots and test results before presenting.
+The Weekly Meal Planner & Grocery List project demonstrates how Generative AI can be integrated with traditional programming and structured data to solve a practical everyday problem.
+
+Through this project, I gained hands-on experience in prompt engineering, Python development, dataset processing, AI integration and application testing. I also learned that AI-generated outputs require validation and human review to ensure reliability.
+
+Future enhancements could include expanding the recipe database, introducing more personalised meal recommendations, improving nutritional analysis and adding additional dietary preferences.
+
+Overall, this project strengthened my understanding of how AI can be used as a practical tool to develop useful, user-focused applications.
