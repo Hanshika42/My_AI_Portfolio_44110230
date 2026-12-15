@@ -1,5 +1,4 @@
 # My AI Portfolio
-## About this portfolio
 
 This repository documents my learning and practical work from the Generative AI module. It includes prompt exercises, AI-assisted coding, productivity samples, an individual AI mini-project, and a reflection on responsible AI use.
 
