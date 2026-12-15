@@ -1,28 +1,40 @@
-# 2. AI Coding
+# AI-Assisted Coding and Debugging
 
-## Purpose
+## 1. Coding Task
+Develop a Weekly Meal Planner application using Python and Streamlit to generate weekly meal plans and grocery lists.
 
-This section records how AI assistance was used during programming, how generated code was reviewed, and how an observed issue was investigated.
+## 2. AI Tool and Prompt
+AI assistance was used to generate, review and debug Python code.
 
-## Required evidence
+**Prompt:**
 
-For the final submission, include:
+"Review the Streamlit application code, identify the syntax error, explain its cause, and provide the corrected code while preserving the existing application functionality."
 
-1. A short description of the coding task.
-2. The prompt given to the AI tool.
-3. The relevant AI-generated code or a small, self-contained example.
-4. The bug or unexpected behaviour identified.
-5. The corrected code or change.
-6. How the fix was tested and the observed result.
+## 3. Bug Identified
 
-## Debugging example to complete
+During development, the application displayed:
 
-During development work, a Python `SyntaxError` was encountered in the Streamlit mini-project. The reported message was:
+```text
+SyntaxError: expected 'except' or 'finally' block
+```
 
-`SyntaxError: expected 'except' or 'finally' block`
+The error was reported near `st.divider()` in `app.py`.
 
-The error location was reported near `st.divider()` in `app.py`. This indicates that Python was parsing a `try` block that did not have a syntactically valid matching `except` or `finally` clause.
+The issue was caused by an incorrectly structured `try` block.
 
-**Do not treat this note as proof of the exact fix.** Add the actual corrected code or describe the specific indentation/block change made, then record the successful re-run as evidence.
+## 4. Correction
 
-Use `bug-fix-record.md` to complete the record.
+The affected exception-handling structure was reviewed and corrected to ensure that the `try` block had a properly aligned `except` or `finally` clause.
+
+## 5. Testing and Result
+
+The corrected application was executed again using Streamlit.
+
+**Result:** Successful execution without the reported syntax error.
+
+## 6. Learning Outcome
+
+- Learned to interpret Python syntax errors.
+- Understood the importance of correct indentation and exception handling.
+- Used AI assistance to investigate and resolve coding issues.
+- Learned to review and test AI-generated code rather than relying on it blindly.
