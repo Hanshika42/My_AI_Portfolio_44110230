@@ -2,7 +2,7 @@
 
 ## Link 
 
-https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/
+https://myaiportfolio44110230git-3c6pj9excxn5kcg8qeege4.streamlit.app/
 
 ## Project Overview
 
@@ -156,9 +156,9 @@ python -m streamlit run app.py
 
 The Weekly Meal Planner is deployed and accessible online.
 
-**[Launch Weekly Meal Planner](https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/)**
+**[Launch Weekly Meal Planner](https://myaiportfolio44110230git-3c6pj9excxn5kcg8qeege4.streamlit.app/)**
 
-https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/
+https://myaiportfolio44110230git-3c6pj9excxn5kcg8qeege4.streamlit.app/
 
 **Technologies:** Python | Streamlit | Pandas | Groq API
 
