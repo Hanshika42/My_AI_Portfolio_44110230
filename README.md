@@ -42,4 +42,4 @@ The application uses a recipe dataset and an AI-assisted workflow to generate a 
 
 ## Portfolio note
 
-AI tools were used as assistants during selected activities. Generated content and code were reviewed, tested where applicable, and documented. The final responsibility for checking and presenting the work remains with me.
+AI tools were used as assistants during selected activities. Generated content and code were reviewed, tested where applicable, and documented.

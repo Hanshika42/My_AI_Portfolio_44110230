@@ -18,7 +18,7 @@ Python requires every `try` statement to be followed by at least one matching `e
 
 ## Before: Minimal illustration of the incomplete structure
 
-The following is a simplified illustration of the type of structural problem described in the debugging record. It is **not claimed to be the exact original code from `app.py`**.
+The following is a simplified illustration of the type of structural problem described in the debugging record.
 
 ```python
 try:
@@ -62,7 +62,7 @@ python -m streamlit run app.py
 
 The recorded result was that the application launched successfully without the reported syntax error.
 
-This verifies that the reported syntax issue was resolved. It should not be interpreted as proof that every application feature passed all functional tests; those results are documented separately in `4-ai-mini-project/test-log.md`.
+This verifies that the reported syntax issue was resolved. Additional application feature functional tests and results are documented separately in `4-ai-mini-project/test-log.md`.
 
 ## Learning outcome
 

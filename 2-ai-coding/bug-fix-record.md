@@ -32,4 +32,4 @@ I learned how to interpret Python tracebacks, identify indentation and exception
 
 ## Supporting code example
 
-A simplified before-and-after illustration is provided in [code-before-after-example.md](./code-before-after-example.md). It explains the Python syntax requirement without claiming to reproduce the exact original code from `app.py`.
+A simplified before-and-after illustration is provided in [code-before-after-example.md](./code-before-after-example.md).

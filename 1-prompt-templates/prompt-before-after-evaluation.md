@@ -238,4 +238,4 @@ It narrows the research scope, defines the required citation fields and instruct
 
 ## Overall learning outcome
 
-These exercises demonstrate how prompt quality can be improved by adding context, clear instructions, constraints, output formats and verification requirements. The before-and-after examples also show that a detailed prompt does not guarantee a correct response. AI-generated content still needs to be checked against reliable sources, project requirements and actual test results.
+These exercises demonstrate how prompt quality can be improved by adding context, clear instructions, constraints, output formats and verification requirements. The before-and-after examples also show that a detailed prompt does not guarantee a correct response.
