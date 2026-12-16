@@ -1,29 +1,45 @@
 # My AI Portfolio
 
-This repository documents my learning and practical work from the Generative AI module. It includes prompt exercises, AI-assisted coding, productivity samples, an individual AI mini-project, and a reflection on responsible AI use.
+**Name:** Hanshika Mukesh Singh  
+**Course:** B.E. Computer Science and Engineering  
+**Institution:** Sathyabama Institute of Science & Technology  
+**Module:** Generative AI
+
+## About this portfolio
+
+This repository presents my learning and practical work from the Generative AI module. It includes prompt-engineering exercises, AI-assisted coding and debugging, productivity samples, an individual AI mini-project, and a reflection on responsible AI use.
 
 ## Repository contents
 
 | Section | Contents |
 |---|---|
-| [Prompt templates](./1-prompt-templates%20(05-12-2026)/) | Original prompt-exercise PDFs and supporting evidence |
-| [AI coding](./2-ai-coding/) | Coding workflow, debugging record and verification notes |
-| [Productivity](./3-productivity/) | AI-assisted summary, email and presentation outline |
-| [AI mini-project](./4-ai-mini-project/) | Weekly Meal Planner & Grocery List application and supplementary documentation |
-| [Reflection](./5-reflection.md) | Learning, limitations, responsible use and future improvements |
+| [1. Prompt Templates](./1-prompt-templates/) | Prompt exercises, prompt improvements, comparisons and evaluation |
+| [2. AI Coding](./2-ai-coding/) | AI-assisted coding documentation and a bug-fix record |
+| [3. Productivity](./3-productivity/) | Project summary, professional email and presentation outline |
+| [4. AI Mini-Project](./4-ai-mini-project/) | Weekly Meal Planner & Grocery List application, dataset and documentation |
+| [5. Reflection](./5-reflection.md) | Learning, limitations, responsible AI practices and future improvements |
 
-## Skills practised
+## Skills demonstrated
 
-- Prompt design and task decomposition
+- Prompt design, refinement and task decomposition
 - Structured output and JSON formatting
+- Evaluating AI responses and checking for hallucinations
 - AI-assisted Python development and debugging
 - Working with CSV datasets and data validation
 - Building an interactive application using Streamlit
-- Testing outputs and reviewing AI-generated content
-- Responsible AI use, including checking hallucinations and privacy risks
+- Testing generated outputs and reviewing AI-generated content
+- Responsible AI use, including verification and privacy awareness
 
-## Individual mini-project
+## Individual AI mini-project
 
-**Weekly Meal Planner & Grocery List**
+### Weekly Meal Planner & Grocery List
 
-The application uses a recipe dataset and an AI-assisted workflow to generate a weekly meal plan and grocery list based on user inputs. The original project files are preserved in `4-ai-mini-project/weekly-meal-planner/`.
+The application uses a recipe dataset and an AI-assisted workflow to generate a weekly meal plan and corresponding grocery list based on user inputs. The project is located directly in `4-ai-mini-project/`.
+
+**Technology stack:** Python, Streamlit, Pandas, Groq API and CSV.
+
+**Live demo:** https://myaiportfolio44110230-jnyksvjhes2djogyimfggq7.streamlit.app/
+
+## Portfolio note
+
+AI tools were used as assistants during selected activities. Generated content and code were reviewed, tested where applicable, and documented. The final responsibility for checking and presenting the work remains with me.

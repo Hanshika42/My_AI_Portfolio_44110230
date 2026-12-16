@@ -11,7 +11,7 @@ The portfolio includes my prompt exercises, AI-assisted coding documentation, pr
 **GitHub repository:** https://github.com/Hanshika42/My_AI_Portfolio_44110230
 
 
-**Mini-project demo:** https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/
+**Mini-project demo:** https://myaiportfolio44110230-jnyksvjhes2djogyimfggq7.streamlit.app/
 
 Thank you for your guidance and support.
 

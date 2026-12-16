@@ -28,3 +28,8 @@ The incorrectly structured exception-handling block was corrected by aligning th
 
 ## What I Learned
 I learned how to interpret Python tracebacks, identify indentation and exception-handling errors, and use AI assistance to debug code. I also understood the importance of testing corrections before considering a coding task complete.
+
+
+## Supporting code example
+
+A simplified before-and-after illustration is provided in [code-before-after-example.md](./code-before-after-example.md). It explains the Python syntax requirement without claiming to reproduce the exact original code from `app.py`.
