@@ -38,7 +38,7 @@ The application uses a recipe dataset and an AI-assisted workflow to generate a 
 
 **Technology stack:** Python, Streamlit, Pandas, Groq API and CSV.
 
-**Live demo:** https://myaiportfolio44110230-jnyksvjhes2djogyimfggq7.streamlit.app/
+**Live demo:** https://myaiportfolio44110230git-3c6pj9excxn5kcg8qeege4.streamlit.app/
 
 ## Portfolio note
 
